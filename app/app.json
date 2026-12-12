@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Kinoo Couple",
+    "slug": "kinoo-couple",
+    "scheme": "kinoocouple",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": { "bundleIdentifier": "app.kinoo.couple", "supportsTablet": false },
+    "android": { "package": "app.kinoo.couple" },
+    "plugins": ["expo-router", "expo-secure-store"],
+    "experiments": { "typedRoutes": false }
+  }
+}
