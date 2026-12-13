@@ -1,3 +1,4 @@
+import './env.js';
 import { readFileSync } from 'node:fs';
 import { pool } from './db.js';
 
